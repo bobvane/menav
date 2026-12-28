@@ -16,14 +16,30 @@ categories:
   - name: 个人项目
     icon: fas fa-code # 分类图标（Font Awesome）
     sites:
-      - name: MeNav
-        icon: fab fa-github # 手动图标（manual 模式显示；favicon 模式下作为回退）
-        description: 一键部署的个人导航站生成器，支持书签导入与自动构建，轻松整理展示您的网络收藏 # 站点描述
-        url: https://github.com/rbetree/menav
-      - name: MarksVault
+      - name: VPS-Tailscale-DERP-AutoSetup
         icon: fab fa-github
-        description: 一个强大的浏览器扩展，用于智能管理、整理和安全备份您的书签数据
-        url: 'https://github.com/rbetree/MarksVault'
+        description: 一键部署 Tailscale DERP 中继节点，自动证书与续期、BBR 优化、中文交互
+        url: https://github.com/bobvane/VPS-Tailscale-DERP-AutoSetup
+      - name: SUB-Aggregation
+        icon: fab fa-github
+        description: 多个节点与订阅汇聚成一条订阅地址，自动测速分组，个人 Docker 使用
+        url: https://github.com/bobvane/SUB-Aggregation
+      - name: hongguo-tv
+        icon: fab fa-github
+        description: 红果短剧 Android TV 客户端，Kotlin+Compose，支持 Z1000 Pro
+        url: https://github.com/bobvane/hongguo-tv
+      - name: bobvane-hermes-fnos
+        icon: fab fa-github
+        description: Hermes Agent 的 fnOS 原生应用包，桌面入口一键安装
+        url: https://github.com/bobvane/bobvane-hermes-fnos
+      - name: agent2api-fnos
+        icon: fab fa-github
+        description: Agent2API 的 fnOS 原生封装，安装时自动下载官方 Linux 服务端
+        url: https://github.com/bobvane/agent2api-fnos
+      - name: hermes-code-agent
+        icon: fab fa-github
+        description: Hermes 项目编程能力提升Skill。
+        url: https://github.com/bobvane/hermes-code-agent
   - name: star
     icon: fas fa-star
     sites:
