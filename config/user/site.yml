@@ -43,7 +43,7 @@ security:
 #   - dark/light：首屏默认主题；用户点击按钮切换后会写入 localStorage 并覆盖该默认值
 #   - system：跟随系统 prefers-color-scheme；用户手动切换后同样会写入 localStorage 并停止跟随
 theme:
-  mode: dark # 可选: dark | light | system（默认 dark）
+  mode: light # 可选: dark | light | system（默认 dark）
 
 # 字体设置：全站基础字体
 # - source: css | google | system
@@ -67,8 +67,8 @@ fonts:
 profile:
   # 注意：首页（导航第一项）标题区优先使用 profile.title/profile.subtitle
   # 因此建议把首页希望展示的文案写在这里，避免“改了 pages/<首页id>.yml 但首页不生效”的误会
-  title: Hello 你好！
-  subtitle: Welcome to My Navigation 欢迎来到我的导航站
+  title: 你好！
+  subtitle: 欢迎来到我的导航站
 
 # RSS（Phase 2）：用于 articles 页面文章聚合
 # 说明：
@@ -92,7 +92,7 @@ rss:
 # - username：你的 GitHub 用户名（例如 torvalds）
 # - heatmapColor：热力图主题色（不带 #，例如 339af0）
 github:
-  username: 'rbetree' # 你的 GitHub 用户名（例如 torvalds；为空则 projects 页不展示热力图）
+  username: 'bobvane' # 你的 GitHub 用户名（例如 torvalds；为空则 projects 页不展示热力图）
   heatmapColor: 37b24d
   cacheDir: dev # projects 仓库元信息缓存目录（默认 dev，仓库默认 gitignore）
 
